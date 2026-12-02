@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-elele.svg",
+  "backgroundColor": "#160F0E",
+  "foregroundColor": "#F7D8CF",
+  "strongColor": "#E9B5A6",
+  "weakColor": "#A88A84",
+  "radarColor": "#D4897B",
+  "growingAnimation": true,
+  "contribColors": ["#2A1F1D", "#5E3A3D", "#9A5B62", "#D4897B", "#F7D8CF"]
+}
